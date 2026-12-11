@@ -1,0 +1,11 @@
+#include<stdio.h>
+int main()
+{
+  int a[3]={1,2,3},pd=1;
+  for(i=0;i<=3;i++)
+  {
+    pd=pd*a[i];
+  }
+  printf("%d",pd);
+  return 0;
+}
