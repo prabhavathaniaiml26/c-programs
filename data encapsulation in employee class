@@ -1,0 +1,33 @@
+
+#include<iostream>
+#include<string>
+using namespace std;
+
+class employee
+{
+    public:
+    string name;
+    int empid;
+
+    void setvalue(int i, string n)
+    {
+        name=n;
+        empid=i;
+    }
+
+    void display()
+    {
+        cout<<"Name: "<<name<<endl;
+        cout<<"Employee ID: "<<empid<<endl;
+    }
+};
+
+int main()
+{
+    employee e1;
+
+    e1.setvalue(1078,"Prithiga");
+    e1.display();
+
+    return 0;
+}
