@@ -1,0 +1,18 @@
+
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    int age = 25;
+    float mark = 99.9;
+    char grade = 'A';
+    double salary = 25000.00;
+
+    cout<<"Age = "<<age<<endl;
+    cout<<"Mark = "<<mark<<endl;
+    cout<<"Grade = "<<grade<<endl;
+    cout<<"Salary = "<<salary<<endl;
+
+    return 0;
+}
