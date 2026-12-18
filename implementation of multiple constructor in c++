@@ -1,0 +1,39 @@
+
+#include<iostream>
+#include<string>
+using namespace std;
+
+class Book
+{
+    public:
+    string name;
+    int page;
+
+    Book()
+    {
+        cout<<"Book is created"<<endl;
+    }
+
+    Book(string N)
+    {
+        page=0;
+        name=N;
+        cout<<page<<" "<<name<<endl;
+    }
+
+    Book(int P)
+    {
+        page=P;
+        name="NIL";
+        cout<<page<<" "<<name<<endl;
+    }
+};
+
+int main()
+{
+    Book B;
+    Book B1("120");
+    Book B2(120);
+
+    return 0;
+}
