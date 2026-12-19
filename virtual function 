@@ -1,0 +1,33 @@
+
+#include <iostream>
+using namespace std;
+
+class School
+{
+public:
+    virtual void display()
+    {
+        cout << "Welcome to our school" << endl;
+    }
+};
+
+class GovtSchool : public School
+{
+public:
+    void display() override
+    {
+        cout << "Welcome to government school";
+    }
+};
+
+int main()
+{
+    School *p;
+    GovtSchool g;
+
+    p = &g;
+
+    p->display();
+
+    return 0;
+}
