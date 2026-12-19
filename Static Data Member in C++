@@ -1,0 +1,25 @@
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+class AItools
+{
+public:
+    string name;
+    static int user;
+
+    AItools()
+    {
+        cout << user++ << endl;
+    }
+};
+
+int AItools::user = 1;
+
+int main()
+{
+    AItools ai[2];
+
+    return 0;
+}
