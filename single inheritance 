@@ -1,0 +1,40 @@
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+class person
+{
+public:
+    string name;
+    string add;
+    int age;
+};
+
+class student : public person
+{
+public:
+    int rollno;
+
+    void display()
+    {
+        cout << "Name: " << name << endl;
+        cout << "Address: " << add << endl;
+        cout << "Age: " << age << endl;
+        cout << "Roll No: " << rollno << endl;
+    }
+};
+
+int main()
+{
+    student s;
+
+    s.rollno = 40;
+    s.name = "Arun";
+    s.add = "Cuddalore";
+    s.age = 18;
+
+    s.display();
+
+    return 0;
+}
