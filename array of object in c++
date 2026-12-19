@@ -1,0 +1,28 @@
+
+#include <iostream>
+using namespace std;
+
+class college
+{
+public:
+    int a;
+
+    college()
+    {
+        cout << "Hello" << endl;
+    }
+
+    ~college()
+    {
+        cout << "Destructor is called" << endl;
+    }
+};
+
+int main()
+{
+    college c[3];
+
+    cout << "Rate" << endl;
+
+    return 0;
+}
